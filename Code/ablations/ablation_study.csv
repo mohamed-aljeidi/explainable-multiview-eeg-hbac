@@ -1,0 +1,18 @@
+group,ablation,setting,KL_highvote,note
+A multi-view,EEG + Spectrogram + Tabular,5fold-OOF,0.2134,3-view (tab~0)
+A multi-view,EEG + Tabular (drop spectrogram),5fold-OOF,0.2235,2-view
+A multi-view,Tabular only,5fold-OOF,0.5565,single view
+ANCHOR,EEG + Spectrogram fusion — beats paper,5fold-OOF,0.2134,best ensemble
+ANCHOR,EEG (VIPEEGNet) — beats paper,5fold-OOF,0.2239,single view
+ANCHOR,Spectrogram (STFT),5fold-OOF,0.2714,single view
+B fusion,Weighted late (EEG+Spec),5fold-OOF,0.2134,tuned
+B fusion,Intermediate/joint feature fusion (multi-scale),fold-0,0.2578,joint hurts vs late
+B fusion,Equal-average (EEG/Spec/Tab),5fold-OOF,0.2641,naive fusion
+C label,EEG two-stage (high-vote select) [ref],fold-0,0.2466,the fix
+C label,EEG stage-1 only (no high-vote FT),fold-0,0.3019,isolates two-stage
+C label,EEG EB-denoise label smoothing,fold-0,0.307,hurts
+D representation,EEG augmentation off,fold-0,0.275,isolates augmentation
+D representation,EEG no ImageNet pretrain (random init),fold-0,0.2754,tests pretraining value
+D representation,Spectrogram: Kaggle-provided (vs our STFT),fold-0,0.3889,input source
+D representation,EEG raw-1D ResNet-GRU,fold-0,0.4309,raw 1D weak
+D representation,EEG raw-1D WaveNet,fold-0,0.4476,image+pretrain >> raw 1D

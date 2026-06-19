@@ -1,0 +1,9 @@
+{
+  "best_fusion": "scalar",
+  "scalar_weights": {
+    "EEG": 0.72,
+    "Spectrogram": 0.279,
+    "Tabular": 0.001
+  },
+  "uncertainty_voteentropy_spearman": 0.737
+}

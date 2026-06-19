@@ -1,0 +1,20 @@
+{
+  "channel": {
+    "unit": "channels",
+    "n": 240,
+    "mean_drop_top": 0.022,
+    "mean_drop_random": 0.0227,
+    "ratio": 0.97,
+    "wilcoxon_p": 0.734310730359027,
+    "validated": false
+  },
+  "time": {
+    "unit": "time",
+    "n": 240,
+    "mean_drop_top": 0.0493,
+    "mean_drop_random": 0.036,
+    "ratio": 1.37,
+    "wilcoxon_p": 0.5066693157789383,
+    "validated": false
+  }
+}

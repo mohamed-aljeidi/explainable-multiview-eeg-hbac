@@ -1,0 +1,18 @@
+model,modality,type,macroF1,KLD_highvote,KLD_expanded,KLD_collapsed,CV
+EEG + Spectrogram (weighted late) [BEST],EEG + spectrogram,"fusion (late, multimodal) [ANCHOR]",0.67,0.2134,0.6683,0.5426,5-fold OOF
+EEG + Spectrogram + Tabular,EEG + spectrogram + features,"fusion (late, 3-view)",0.67,0.2134,0.6683,0.5426,5-fold OOF
+"EEG (VIPEEGNet, EEG->image)",EEG (waveform->image),unimodal [ANCHOR],0.677,0.2239,0.6954,0.5687,5-fold OOF
+EEG + Tabular (no spectrogram),EEG + features,"fusion (late, 2-view)",0.676,0.242,0.6694,0.5582,5-fold OOF
+Equal-average (EEG/Spec/Tab),EEG + spectrogram + features,"fusion (late, equal ensemble)",0.655,0.2641,0.6707,0.5605,5-fold OOF
+Spectrogram (STFT),EEG spectrogram (STFT),unimodal [ANCHOR],0.629,0.2714,0.7333,0.5869,5-fold OOF
+Tabular (CatBoost),EEG hand-crafted features,unimodal,0.477,0.5565,0.9161,0.8157,5-fold OOF
+Multi-scale (EEG+spec joint),EEG + spectrogram,fusion (joint/intermediate),0.627,0.2578,0.7969,0.5781,fold-0
+EEG faithful 2-fold (SUPERSEDED),EEG (waveform->image),unimodal (superseded partial run),0.647,0.2668,0.5876,0.5004,fold-0
+EEG aug-off (abl.),EEG (waveform->image),unimodal (ablation),0.627,0.275,0.7427,0.5363,fold-0
+EEG no-pretrain (abl.),EEG (waveform->image),unimodal (ablation),0.636,0.2754,0.8564,0.6529,fold-0
+EEG stage-1 only (abl.),EEG (waveform->image),unimodal (ablation),0.623,0.3019,0.6404,0.4985,fold-0
+EEG pre-stage2-fix (SUPERSEDED),EEG (waveform->image),unimodal (superseded earlier version),0.644,0.3026,0.6499,0.4898,fold-0
+EEG EB-denoise (label abl.),EEG (waveform->image),unimodal (label ablation),0.625,0.307,0.8531,0.6666,fold-0
+Spectrogram (Kaggle-provided),EEG spectrogram (provided),unimodal,0.556,0.3889,0.8395,0.6899,fold-0
+EEG 1D ResNet-GRU,EEG waveform (1D),unimodal,0.494,0.4309,1.0522,0.8558,fold-0
+EEG 1D WaveNet,EEG waveform (1D),unimodal,0.441,0.4476,1.1073,0.9269,fold-0

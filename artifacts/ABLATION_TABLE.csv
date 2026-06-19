@@ -1,0 +1,12 @@
+run,highvote_KL,collapsed_KL,macroF1,macroAUC,n_records
+VIPEEGNet_Stage2Fix_v1,0.2239,0.5687,0.6457,-,20183
+Multiscale_Stage2Fix_v1,0.2578,0.5781,0.6201,-,3803
+VIPEEGNet_Faithful_v1,0.2668,0.5004,0.6787,-,8048
+Spectrogram_v1,0.2714,0.5869,0.6297,-,20183
+VIPEEGNet_Replication_v1,0.3026,0.4898,0.7005,-,3803
+VIPEEGNet_EBdenoise_k5_v1,0.307,0.6666,0.6023,-,3803
+KaggleSpec_v1,0.3889,0.6899,0.6147,-,3803
+ResNet1DGRU_Stage2Fix_v1,0.4309,0.8558,0.4853,-,3803
+WaveNet1D_Stage2Fix_v1,0.4476,0.9269,0.4384,-,3803
+Tabular_v1,0.6017,0.8328,0.4539,0.8639,20183
+VIPEEGNet_Authors_TF_fold0,,,,-,0

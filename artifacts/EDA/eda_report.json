@@ -1,0 +1,97 @@
+{
+  "inventory": {
+    "rows": 106800,
+    "patients": 1950,
+    "eeg_ids": 17089,
+    "spectrogram_ids": 11138,
+    "train_eeg_files": 17300,
+    "train_spec_files": 11138,
+    "votes_per_row_min": 1,
+    "votes_per_row_median": 3.0,
+    "votes_per_row_max": 28,
+    "rows_high_vote_ge10": 39946,
+    "rows_high_vote_ge20": 945
+  },
+  "consensus_counts": {
+    "seizure": 20933,
+    "lpd": 14856,
+    "gpd": 16702,
+    "lrda": 16640,
+    "grda": 18861,
+    "other": 18808
+  },
+  "vote_mass_share": {
+    "seizure": 0.121,
+    "lpd": 0.157,
+    "gpd": 0.1743,
+    "lrda": 0.1307,
+    "grda": 0.146,
+    "other": 0.271
+  },
+  "highvote_class_share": {
+    "seizure": 0.0149,
+    "lpd": 0.1863,
+    "gpd": 0.2523,
+    "lrda": 0.156,
+    "grda": 0.1348,
+    "other": 0.2558
+  },
+  "windows_per_patient": {
+    "max": 2215,
+    "median": 19.0,
+    "mean": 54.77
+  },
+  "folds": {
+    "n_folds": 5,
+    "patients_crossing_folds": 0,
+    "rows_per_fold": {
+      "1": 21360,
+      "2": 21360,
+      "3": 21360,
+      "4": 21360,
+      "5": 21360
+    }
+  },
+  "raw_eeg": {
+    "columns": [
+      "Fp1",
+      "F3",
+      "C3",
+      "P3",
+      "F7",
+      "T3",
+      "T5",
+      "O1",
+      "Fz",
+      "Cz",
+      "Pz",
+      "Fp2",
+      "F4",
+      "C4",
+      "P4",
+      "F8",
+      "T4",
+      "T6",
+      "O2",
+      "EKG"
+    ],
+    "n_channels": 20,
+    "length_samples": 18000,
+    "approx_seconds": 90.0
+  },
+  "raw_eeg_quality": {
+    "median_nan_frac": 0.0,
+    "median_p99_amp_uv": 457.8
+  },
+  "spectrogram": {
+    "n_columns": 401,
+    "regions": [
+      "LL",
+      "LP",
+      "RL",
+      "RP"
+    ],
+    "time_bins": 320,
+    "has_time_col": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "baseline_kl": 0.2239,
+  "cv_temp_kl": 0.2241,
+  "gain": -0.0002,
+  "global_bestT": 1.05
+}
